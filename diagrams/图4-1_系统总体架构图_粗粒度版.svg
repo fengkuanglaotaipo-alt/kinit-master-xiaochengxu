@@ -1,0 +1,94 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="900" viewBox="0 0 1800 900">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1f2a44" flood-opacity="0.14"/>
+    </filter>
+    <marker id="blueArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3157b7"/>
+    </marker>
+    <marker id="greenArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#21966f"/>
+    </marker>
+    <marker id="orangeArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#d7792f"/>
+    </marker>
+    <style>
+      .title{font:700 44px 'Microsoft YaHei',Arial,sans-serif;fill:#101828}
+      .subtitle{font:400 20px 'Microsoft YaHei',Arial,sans-serif;fill:#667085}
+      .sectionTitle{font:700 28px 'Microsoft YaHei',Arial,sans-serif;fill:#1f2a44}
+      .boxTitle{font:700 24px 'Microsoft YaHei',Arial,sans-serif;fill:#1f2a44}
+      .boxText{font:400 19px 'Microsoft YaHei',Arial,sans-serif;fill:#475467}
+      .small{font:400 17px 'Microsoft YaHei',Arial,sans-serif;fill:#667085}
+      .num{font:700 20px 'Microsoft YaHei',Arial,sans-serif;fill:#fff}
+      .legend{font:400 18px 'Microsoft YaHei',Arial,sans-serif;fill:#475467}
+      .panel{fill:#fbfcff;stroke:#d7def2;stroke-width:2;rx:26;filter:url(#shadow)}
+      .front{fill:#f7f9ff;stroke:#6f8dd5;stroke-width:3;rx:18}
+      .back{fill:#fff;stroke:#7b95dc;stroke-width:3;rx:18}
+      .store{fill:#f2fbf7;stroke:#65b895;stroke-width:3;rx:18}
+      .file{fill:#fff8f1;stroke:#dda36f;stroke-width:3;rx:18}
+      .blue{stroke:#3157b7;stroke-width:5;fill:none;marker-end:url(#blueArrow)}
+      .green{stroke:#21966f;stroke-width:5;fill:none;marker-end:url(#greenArrow)}
+      .orange{stroke:#d7792f;stroke-width:5;fill:none;marker-end:url(#orangeArrow);stroke-dasharray:12 10}
+      .return{stroke:#3157b7;stroke-width:4;fill:none;marker-end:url(#blueArrow);stroke-dasharray:12 10}
+    </style>
+  </defs>
+
+  <rect width="1800" height="900" fill="#ffffff"/>
+  <text x="900" y="70" text-anchor="middle" class="title">流动摊贩“一户一档”监管系统总体架构</text>
+  <text x="900" y="106" text-anchor="middle" class="subtitle">粗粒度展示前端入口、后端服务与数据持久化存储之间的关系</text>
+
+  <rect x="85" y="185" width="450" height="505" class="panel"/>
+  <circle cx="125" cy="230" r="25" fill="#3157b7"/><text x="125" y="237" text-anchor="middle" class="num">1</text>
+  <text x="310" y="238" text-anchor="middle" class="sectionTitle">前端应用层</text>
+  <rect x="135" y="285" width="350" height="135" class="front"/>
+  <text x="310" y="325" text-anchor="middle" class="boxTitle">微信小程序端</text>
+  <text x="310" y="360" text-anchor="middle" class="boxText">普通用户投诉反馈</text>
+  <text x="310" y="392" text-anchor="middle" class="boxText">管理员移动端监管操作</text>
+
+  <rect x="135" y="475" width="350" height="135" class="front"/>
+  <text x="310" y="515" text-anchor="middle" class="boxTitle">电脑端管理后台</text>
+  <text x="310" y="550" text-anchor="middle" class="boxText">用户、摊位、工单管理</text>
+  <text x="310" y="582" text-anchor="middle" class="boxText">监管概览与智慧大屏</text>
+
+  <rect x="675" y="185" width="450" height="505" class="panel"/>
+  <circle cx="715" cy="230" r="25" fill="#3157b7"/><text x="715" y="237" text-anchor="middle" class="num">2</text>
+  <text x="900" y="238" text-anchor="middle" class="sectionTitle">后端服务层</text>
+  <rect x="725" y="285" width="350" height="325" class="back"/>
+  <text x="900" y="328" text-anchor="middle" class="boxTitle">FastAPI 接口服务</text>
+  <text x="900" y="370" text-anchor="middle" class="boxText">用户认证与 Token 权限校验</text>
+  <text x="900" y="408" text-anchor="middle" class="boxText">投诉反馈与图片上传</text>
+  <text x="900" y="446" text-anchor="middle" class="boxText">监管工单处理</text>
+  <text x="900" y="484" text-anchor="middle" class="boxText">用户与摊位档案管理</text>
+  <text x="900" y="522" text-anchor="middle" class="boxText">数据统计与大屏接口</text>
+  <text x="900" y="560" text-anchor="middle" class="small">SQLAlchemy / DAL 完成数据库访问</text>
+
+  <rect x="1265" y="185" width="450" height="505" class="panel"/>
+  <circle cx="1305" cy="230" r="25" fill="#21966f"/><text x="1305" y="237" text-anchor="middle" class="num">3</text>
+  <text x="1490" y="238" text-anchor="middle" class="sectionTitle">数据持久化层</text>
+  <rect x="1315" y="285" width="350" height="195" class="store"/>
+  <text x="1490" y="325" text-anchor="middle" class="boxTitle">MySQL 数据库</text>
+  <text x="1490" y="363" text-anchor="middle" class="boxText">用户信息：vadmin_auth_user</text>
+  <text x="1490" y="397" text-anchor="middle" class="boxText">摊位档案：vendor_stall</text>
+  <text x="1490" y="431" text-anchor="middle" class="boxText">反馈工单：vendor_feedback</text>
+  <text x="1490" y="455" text-anchor="middle" class="small">登录记录、状态与统计数据来源</text>
+
+  <rect x="1315" y="535" width="350" height="105" class="file"/>
+  <text x="1490" y="575" text-anchor="middle" class="boxTitle">服务器文件存储</text>
+  <text x="1490" y="610" text-anchor="middle" class="boxText">保存反馈现场图片</text>
+  <text x="1490" y="634" text-anchor="middle" class="small">图片路径写入反馈工单表</text>
+
+  <path d="M535 440 L675 440" class="blue"/>
+  <text x="605" y="420" text-anchor="middle" class="small">API 请求</text>
+  <path d="M1125 440 L1265 440" class="green"/>
+  <text x="1195" y="420" text-anchor="middle" class="small">数据读写</text>
+  <path d="M1125 560 C1195 560 1235 586 1315 586" class="orange"/>
+  <text x="1215" y="548" text-anchor="middle" class="small">图片上传</text>
+  <path d="M1265 345 C1040 125 635 125 535 330" class="return"/>
+  <text x="900" y="160" text-anchor="middle" class="small">查询结果、处理状态、统计图表数据返回前端</text>
+
+  <rect x="255" y="745" width="1290" height="88" fill="#fff" stroke="#d0d5dd" stroke-width="2" rx="14"/>
+  <path d="M300 776 L390 776" class="blue"/><text x="410" y="783" class="legend">前端向后端发送业务请求</text>
+  <path d="M665 776 L755 776" class="green"/><text x="775" y="783" class="legend">后端读写 MySQL 持久化数据</text>
+  <path d="M1070 776 L1160 776" class="orange"/><text x="1180" y="783" class="legend">图片文件保存，路径写入数据库</text>
+  <path d="M300 812 L390 812" class="return"/><text x="410" y="819" class="legend">数据返回前端展示</text>
+</svg>

@@ -1,0 +1,94 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="900" viewBox="0 0 1700 900">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#1f2a44" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#25364f"/>
+    </marker>
+    <marker id="softArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2f80ed"/>
+    </marker>
+    <style>
+      .title{font:700 44px 'Microsoft YaHei',Arial,sans-serif;fill:#122033}
+      .subtitle{font:400 20px 'Microsoft YaHei',Arial,sans-serif;fill:#667085}
+      .panelTitle{font:700 30px 'Microsoft YaHei',Arial,sans-serif;fill:#1f3a5f}
+      .persistTitle{font:700 30px 'Microsoft YaHei',Arial,sans-serif;fill:#0f766e}
+      .boxTitle{font:700 23px 'Microsoft YaHei',Arial,sans-serif;fill:#132238}
+      .boxText{font:400 20px 'Microsoft YaHei',Arial,sans-serif;fill:#344054}
+      .small{font:400 18px 'Microsoft YaHei',Arial,sans-serif;fill:#667085}
+      .note{font:400 17px 'Microsoft YaHei',Arial,sans-serif;fill:#2f80ed}
+      .flowPanel{fill:#ffffff;stroke:#7a8aa0;stroke-width:2.8;stroke-dasharray:12 10;rx:22;filter:url(#shadow)}
+      .flowBox{fill:#e8f2ff;stroke:#2f80ed;stroke-width:3;rx:12;filter:url(#shadow)}
+      .handled{fill:#dcfce7;stroke:#16a36a;stroke-width:3;rx:12;filter:url(#shadow)}
+      .rejected{fill:#ffe4e6;stroke:#e5484d;stroke-width:3;rx:12;filter:url(#shadow)}
+      .persistPanel{fill:#e8fbf7;stroke:#0f9f8f;stroke-width:4;rx:22;filter:url(#shadow)}
+      .persistBox{fill:#ffffff;stroke:#12a594;stroke-width:2.8;rx:12;filter:url(#shadow)}
+      .fileBox{fill:#fff7ed;stroke:#f59e0b;stroke-width:2.8;rx:12;filter:url(#shadow)}
+      .arrow{stroke:#25364f;stroke-width:5;fill:none;marker-end:url(#arrow)}
+      .downArrow{stroke:#2f80ed;stroke-width:4;stroke-dasharray:10 8;fill:none;marker-end:url(#softArrow)}
+    </style>
+  </defs>
+
+  <rect width="1700" height="900" fill="#ffffff"/>
+  <text x="850" y="68" text-anchor="middle" class="title">投诉反馈与监管工单处理流程图</text>
+  <!-- 核心业务流程 -->
+  <rect x="30" y="150" width="1655" height="270" class="flowPanel"/>
+  <text x="850" y="210" text-anchor="middle" class="panelTitle">核心业务流程</text>
+
+  <rect x="125" y="280" width="175" height="70" class="flowBox"/>
+  <text x="212" y="323" text-anchor="middle" class="boxText">用户登录</text>
+  <path d="M300 315 L385 315" class="arrow"/>
+
+  <rect x="385" y="280" width="245" height="70" class="flowBox"/>
+  <text x="507" y="323" text-anchor="middle" class="boxText">选择摊位并上报</text>
+  <path d="M630 315 L715 315" class="arrow"/>
+
+  <rect x="715" y="280" width="205" height="70" class="flowBox"/>
+  <text x="817" y="323" text-anchor="middle" class="boxText">生成工单</text>
+  <path d="M920 315 L1005 315" class="arrow"/>
+
+  <rect x="1005" y="280" width="225" height="70" class="flowBox"/>
+  <text x="1117" y="323" text-anchor="middle" class="boxText">管理员核查</text>
+  <path d="M1230 315 L1315 315" class="arrow"/>
+
+  <rect x="1315" y="245" width="175" height="58" class="handled"/>
+  <text x="1402" y="281" text-anchor="middle" class="boxText">已处理</text>
+  <rect x="1315" y="327" width="175" height="58" class="rejected"/>
+  <text x="1402" y="363" text-anchor="middle" class="boxText">已驳回</text>
+  <path d="M1490 315 L1565 315" class="arrow"/>
+
+  <rect x="1565" y="280" width="105" height="70" class="flowBox"/>
+  <text x="1617" y="323" text-anchor="middle" class="boxText">反馈</text>
+
+  <!-- 持久化箭头 -->
+  <path d="M850 420 L850 505" class="downArrow"/>
+  <text x="875" y="468" class="note">反馈内容、图片路径和处理状态持久化保存</text>
+
+  <!-- 数据持久化板块 -->
+  <rect x="120" y="505" width="1460" height="290" class="persistPanel"/>
+  <text x="850" y="560" text-anchor="middle" class="persistTitle">数据持久化板块</text>
+
+  <rect x="190" y="625" width="320" height="115" class="persistBox"/>
+  <text x="350" y="663" text-anchor="middle" class="boxTitle">用户与权限数据</text>
+  <text x="350" y="700" text-anchor="middle" class="boxText">vadmin_auth_user</text>
+  <text x="350" y="728" text-anchor="middle" class="small">用户资料、角色、登录信息</text>
+
+  <rect x="585" y="625" width="320" height="115" class="persistBox"/>
+  <text x="745" y="663" text-anchor="middle" class="boxTitle">摊位档案数据</text>
+  <text x="745" y="700" text-anchor="middle" class="boxText">vendor_stall</text>
+  <text x="745" y="728" text-anchor="middle" class="small">摊位名称、摊主、地址、状态</text>
+
+  <rect x="980" y="625" width="320" height="115" class="persistBox"/>
+  <text x="1140" y="663" text-anchor="middle" class="boxTitle">反馈工单数据</text>
+  <text x="1140" y="700" text-anchor="middle" class="boxText">vendor_feedback</text>
+  <text x="1140" y="728" text-anchor="middle" class="small">问题类型、描述、状态、结果</text>
+
+  <rect x="1335" y="625" width="195" height="115" class="fileBox"/>
+  <text x="1432" y="663" text-anchor="middle" class="boxTitle">图片文件</text>
+  <text x="1432" y="700" text-anchor="middle" class="boxText">本地目录</text>
+  <text x="1432" y="728" text-anchor="middle" class="small">路径写入工单表</text>
+
+  <text x="850" y="840" text-anchor="middle" class="small">管理员处理后，vendor_feedback 中的 status、result、handler_id、handled_at 被更新，用户端和统计页面据此展示最新结果。</text>
+</svg>
+

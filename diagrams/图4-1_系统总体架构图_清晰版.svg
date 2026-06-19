@@ -1,0 +1,148 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1080" viewBox="0 0 1800 1080">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#1f2a44" flood-opacity="0.13"/>
+    </filter>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3157b7"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#21966f"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#d7792f"/>
+    </marker>
+    <style>
+      .title{font:700 44px 'Microsoft YaHei',Arial,sans-serif;fill:#101828;letter-spacing:.2px}
+      .subtitle{font:400 20px 'Microsoft YaHei',Arial,sans-serif;fill:#667085}
+      .layerTitle{font:700 24px 'Microsoft YaHei',Arial,sans-serif;fill:#3157b7}
+      .boxTitle{font:700 23px 'Microsoft YaHei',Arial,sans-serif;fill:#1f2a44}
+      .boxText{font:400 18px 'Microsoft YaHei',Arial,sans-serif;fill:#475467}
+      .small{font:400 16px 'Microsoft YaHei',Arial,sans-serif;fill:#667085}
+      .num{font:700 20px 'Microsoft YaHei',Arial,sans-serif;fill:#fff}
+      .legend{font:400 17px 'Microsoft YaHei',Arial,sans-serif;fill:#475467}
+      .layer{fill:#fbfcff;stroke:#d7def2;stroke-width:2;rx:24}
+      .client{fill:#f7f9ff;stroke:#6f8dd5;stroke-width:3;rx:18;filter:url(#shadow)}
+      .service{fill:#fff;stroke:#7b95dc;stroke-width:3;rx:18;filter:url(#shadow)}
+      .dal{fill:#f2fbf7;stroke:#65b895;stroke-width:3;rx:18;filter:url(#shadow)}
+      .store{fill:#f2fbf7;stroke:#65b895;stroke-width:3;rx:18;filter:url(#shadow)}
+      .file{fill:#fff8f1;stroke:#dda36f;stroke-width:3;rx:18;filter:url(#shadow)}
+      .circleBlue{fill:#3157b7}
+      .circleGreen{fill:#21966f}
+      .circleOrange{fill:#d7792f}
+      .arrowBlue{stroke:#3157b7;stroke-width:4;fill:none;marker-end:url(#arrowBlue)}
+      .arrowGreen{stroke:#21966f;stroke-width:4;fill:none;marker-end:url(#arrowGreen)}
+      .arrowOrange{stroke:#d7792f;stroke-width:4;fill:none;marker-end:url(#arrowOrange)}
+      .dash{stroke-dasharray:10 8}
+      .bus{stroke:#3157b7;stroke-width:5;fill:none;marker-end:url(#arrowBlue)}
+      .tableText{font:400 17px 'Microsoft YaHei',Arial,sans-serif;fill:#344054}
+    </style>
+  </defs>
+
+  <rect width="1800" height="1080" fill="#ffffff"/>
+  <text x="900" y="68" text-anchor="middle" class="title">流动摊贩“一户一档”监管系统总体架构</text>
+  <text x="900" y="102" text-anchor="middle" class="subtitle">采用分层架构展示前端、后端服务与数据持久化存储关系，减少交叉连线</text>
+
+  <rect x="80" y="145" width="1640" height="155" class="layer"/>
+  <text x="120" y="185" class="layerTitle">前端展示层</text>
+  <circle cx="210" cy="235" r="24" class="circleBlue"/><text x="210" y="242" text-anchor="middle" class="num">1</text>
+  <rect x="245" y="198" width="355" height="85" class="client"/>
+  <text x="422" y="230" text-anchor="middle" class="boxTitle">微信小程序端</text>
+  <text x="422" y="260" text-anchor="middle" class="boxText">投诉反馈、我的反馈、监管工单、移动大屏</text>
+
+  <circle cx="760" cy="235" r="24" class="circleBlue"/><text x="760" y="242" text-anchor="middle" class="num">2</text>
+  <rect x="795" y="198" width="375" height="85" class="client"/>
+  <text x="982" y="230" text-anchor="middle" class="boxTitle">电脑端管理后台</text>
+  <text x="982" y="260" text-anchor="middle" class="boxText">用户、摊位、工单、统计概览与智慧大屏</text>
+
+  <circle cx="1330" cy="235" r="24" class="circleBlue"/><text x="1330" y="242" text-anchor="middle" class="num">3</text>
+  <rect x="1365" y="198" width="285" height="85" class="client"/>
+  <text x="1508" y="230" text-anchor="middle" class="boxTitle">HTTP/HTTPS 请求</text>
+  <text x="1508" y="260" text-anchor="middle" class="boxText">RESTful API + Token</text>
+
+  <path d="M600 240 L795 240" class="arrowBlue"/>
+  <path d="M1170 240 L1365 240" class="arrowBlue"/>
+
+  <rect x="80" y="350" width="1640" height="150" class="layer"/>
+  <text x="120" y="390" class="layerTitle">接口认证层</text>
+  <circle cx="360" cy="430" r="24" class="circleBlue"/><text x="360" y="437" text-anchor="middle" class="num">4</text>
+  <rect x="395" y="388" width="440" height="88" class="service"/>
+  <text x="615" y="422" text-anchor="middle" class="boxTitle">FastAPI 统一接口</text>
+  <text x="615" y="453" text-anchor="middle" class="boxText">请求接收、参数校验、统一响应</text>
+
+  <circle cx="1010" cy="430" r="24" class="circleBlue"/><text x="1010" y="437" text-anchor="middle" class="num">5</text>
+  <rect x="1045" y="388" width="430" height="88" class="service"/>
+  <text x="1260" y="422" text-anchor="middle" class="boxTitle">认证与权限控制</text>
+  <text x="1260" y="453" text-anchor="middle" class="boxText">登录认证、Token 校验、普通用户/管理员区分</text>
+
+  <path d="M1508 283 C1508 325 615 335 615 388" class="arrowBlue"/>
+  <path d="M835 432 L1045 432" class="arrowBlue"/>
+
+  <rect x="80" y="550" width="1640" height="205" class="layer"/>
+  <text x="120" y="590" class="layerTitle">业务服务层</text>
+  <circle cx="145" cy="675" r="24" class="circleBlue"/><text x="145" y="682" text-anchor="middle" class="num">6</text>
+
+  <rect x="190" y="625" width="210" height="90" class="service"/>
+  <text x="295" y="660" text-anchor="middle" class="boxTitle">用户管理</text>
+  <text x="295" y="690" text-anchor="middle" class="boxText">用户查询与资料维护</text>
+
+  <rect x="445" y="625" width="210" height="90" class="service"/>
+  <text x="550" y="660" text-anchor="middle" class="boxTitle">摊位档案</text>
+  <text x="550" y="690" text-anchor="middle" class="boxText">一户一档维护</text>
+
+  <rect x="700" y="625" width="210" height="90" class="service"/>
+  <text x="805" y="660" text-anchor="middle" class="boxTitle">投诉反馈</text>
+  <text x="805" y="690" text-anchor="middle" class="boxText">反馈提交与图片路径</text>
+
+  <rect x="955" y="625" width="210" height="90" class="service"/>
+  <text x="1060" y="660" text-anchor="middle" class="boxTitle">工单处理</text>
+  <text x="1060" y="690" text-anchor="middle" class="boxText">状态流转与处理结果</text>
+
+  <rect x="1210" y="625" width="210" height="90" class="service"/>
+  <text x="1315" y="660" text-anchor="middle" class="boxTitle">数据统计</text>
+  <text x="1315" y="690" text-anchor="middle" class="boxText">趋势、分布、排行</text>
+
+  <rect x="1465" y="625" width="210" height="90" class="file"/>
+  <text x="1570" y="660" text-anchor="middle" class="boxTitle">图片上传</text>
+  <text x="1570" y="690" text-anchor="middle" class="boxText">保存文件并返回路径</text>
+
+  <path d="M1260 476 C1260 535 900 535 900 625" class="arrowBlue"/>
+  <path d="M900 580 L900 580" class="bus"/>
+  <path d="M900 580 C295 580 295 625 295 625" class="arrowBlue"/>
+  <path d="M900 580 C550 580 550 625 550 625" class="arrowBlue"/>
+  <path d="M900 580 C805 580 805 625 805 625" class="arrowBlue"/>
+  <path d="M900 580 C1060 580 1060 625 1060 625" class="arrowBlue"/>
+  <path d="M900 580 C1315 580 1315 625 1315 625" class="arrowBlue"/>
+  <path d="M900 580 C1570 580 1570 625 1570 625" class="arrowOrange"/>
+
+  <rect x="80" y="805" width="1640" height="100" class="layer"/>
+  <text x="120" y="845" class="layerTitle">数据访问层</text>
+  <circle cx="465" cy="858" r="24" class="circleGreen"/><text x="465" y="865" text-anchor="middle" class="num">7</text>
+  <rect x="500" y="825" width="800" height="60" class="dal"/>
+  <text x="900" y="862" text-anchor="middle" class="boxTitle">SQLAlchemy ORM + DAL 数据访问对象：统一完成增删改查、聚合统计与软删除</text>
+  <path d="M900 715 L900 825" class="arrowGreen"/>
+
+  <rect x="80" y="940" width="1640" height="100" class="layer"/>
+  <text x="120" y="980" class="layerTitle">数据持久化层</text>
+  <circle cx="250" cy="995" r="24" class="circleGreen"/><text x="250" y="1002" text-anchor="middle" class="num">8</text>
+  <rect x="285" y="960" width="1030" height="60" class="store"/>
+  <text x="800" y="987" text-anchor="middle" class="boxTitle">MySQL 数据库</text>
+  <text x="800" y="1012" text-anchor="middle" class="tableText">vadmin_auth_user 用户表 · vendor_stall 摊位表 · vendor_feedback 反馈工单表 · vadmin_record_login 登录记录表</text>
+
+  <circle cx="1390" cy="995" r="24" class="circleOrange"/><text x="1390" y="1002" text-anchor="middle" class="num">9</text>
+  <rect x="1425" y="960" width="245" height="60" class="file"/>
+  <text x="1548" y="987" text-anchor="middle" class="boxTitle">服务器文件目录</text>
+  <text x="1548" y="1012" text-anchor="middle" class="tableText">反馈图片存储</text>
+
+  <path d="M900 885 L800 960" class="arrowGreen"/>
+  <path d="M1570 715 C1640 795 1640 900 1548 960" class="arrowOrange dash"/>
+  <path d="M1548 960 C1430 900 1100 900 1060 825" class="arrowOrange dash"/>
+
+  <rect x="80" y="107" width="0" height="0" fill="none"/>
+  <rect x="1125" y="145" width="0" height="0" fill="none"/>
+
+  <rect x="80" y="18" width="0" height="0" fill="none"/>
+  <rect x="80" y="1048" width="760" height="0" fill="none"/>
+
+  <rect x="80" y="1040" width="660" height="0" fill="none"/>
+</svg>

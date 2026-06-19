@@ -1,0 +1,230 @@
+{
+	"easycom": {
+		"^u-(.*)": "uview-ui/components/u-$1/u-$1.vue"
+	},
+  "pages": [
+		{
+      "path": "pages/login/login",
+		  "meta":{
+			  "loginAuth": false
+		  },
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+		}, {
+			"path": "pages/index",
+			"meta":{
+				"loginAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "Kinit 移动端框架"
+			}
+		}, {
+			"path": "pages/work/index",
+			"meta":{
+				"loginAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "工作台"
+			}
+		}, {
+			"path": "pages/vendor/report/index",
+			"meta":{
+				"loginAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "问题反馈上报",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/vendor/overview/index",
+			"meta":{
+				"loginAuth": true,
+				"staffAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "监管概览",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/vendor/map/index",
+			"meta":{
+				"loginAuth": true,
+				"staffAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "用户分布",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/vendor/screen/index",
+			"meta":{
+				"loginAuth": true,
+				"staffAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "智慧大屏",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/vendor/stall-admin/index",
+			"meta":{
+				"loginAuth": true,
+				"staffAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "摊位管理",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/vendor/mine/index",
+			"meta":{
+				"loginAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "我的反馈",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/vendor/stalls/index",
+			"meta":{
+				"loginAuth": true,
+				"staffAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "摊位档案",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/vendor/tickets/index",
+			"meta":{
+				"loginAuth": true,
+				"staffAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "监管工单",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/mine/index",
+			"meta":{
+				"loginAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		}, {
+			"path": "pages/mine/avatar/index",
+			"meta":{
+				"loginAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "修改头像"
+			}
+		}, {
+			"path": "pages/mine/info/index",
+			"meta":{
+				"loginAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "个人信息"
+			}
+		}, {
+			"path": "pages/mine/info/edit",
+			"meta":{
+				"loginAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "编辑资料"
+			}
+		}, {
+			"path": "pages/mine/pwd/index",
+			"meta":{
+				"loginAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "修改密码"
+			}
+		}, {
+			"path": "pages/mine/setting/index",
+			"meta":{
+				"loginAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "应用设置"
+			}
+		}, {
+			"path": "pages/mine/help/issue/index",
+			"meta":{
+				"loginAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "常见问题"
+			}
+		}, {
+			"path": "pages/mine/help/issue/info",
+			"meta":{
+				"loginAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "常见问题详情"
+			}
+		}, {
+			"path": "pages/mine/about/index",
+			"meta":{
+				"loginAuth": true
+			},
+			"style": {
+				"navigationBarTitleText": "关于我们"
+			}
+		}, {
+			"path": "pages/common/webview/index",
+			"meta":{
+				"loginAuth": false
+			},
+			"style": {
+				"navigationBarTitleText": "浏览网页"
+			}
+		}, {
+			"path": "pages/common/textview/index",
+			"meta":{
+				"loginAuth": false
+			},
+			"style": {
+				"navigationBarTitleText": "浏览文本"
+			}
+		}
+	],
+  "tabBar": {
+    "color": "#000000",
+    "selectedColor": "#000000",
+    "borderStyle": "white",
+    "backgroundColor": "#ffffff",
+    "list": [{
+        "pagePath": "pages/index",
+        "iconPath": "static/images/tabbar/home.png",
+        "selectedIconPath": "static/images/tabbar/home_.png",
+        "text": "首页"
+      }, {
+        "pagePath": "pages/work/index",
+        "iconPath": "static/images/tabbar/work.png",
+        "selectedIconPath": "static/images/tabbar/work_.png",
+        "text": "工作台"
+      }, {
+        "pagePath": "pages/mine/index",
+        "iconPath": "static/images/tabbar/mine.png",
+        "selectedIconPath": "static/images/tabbar/mine_.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "globalStyle": {
+  	"navigationBarTextStyle": "black",
+  	"navigationBarTitleText": "Kinit",
+  	"navigationBarBackgroundColor": "#F8F8F8",
+  	"backgroundColor": "#F8F8F8",
+		"app-plus":{
+			"titleNView": false
+		}
+  }
+}

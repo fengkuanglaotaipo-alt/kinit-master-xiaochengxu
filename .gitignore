@@ -1,0 +1,31 @@
+﻿# IDE
+.idea/
+.vscode/
+
+# Dependencies / builds
+node_modules/
+dist/
+dist-pro/
+dist-ssr/
+build/
+target/
+
+# Environment files
+.env
+.env.*
+*.local
+
+# Logs
+*.log
+logs/
+
+# Docker / database runtime data
+**/docker_env/mysql/data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Mongo / Redis runtime data
+**/docker_env/mongo/data/
+**/docker_env/redis/data/

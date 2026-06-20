@@ -29,3 +29,6 @@ Thumbs.db
 # Mongo / Redis runtime data
 **/docker_env/mongo/data/
 **/docker_env/redis/data/
+
+# Local diagrams not uploaded to GitHub
+diagrams/
